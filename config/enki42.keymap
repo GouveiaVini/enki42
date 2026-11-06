@@ -211,7 +211,7 @@
         tab {
             bindings = <&kp TAB>;
             layers = <ROMAK>;
-            key-positions = <14 16 3>;
+            key-positions = <13 14 3>;
             timeout-ms = <50>;
             require-prior-idle-ms = <125>;
         };
